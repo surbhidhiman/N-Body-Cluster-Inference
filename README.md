@@ -1,12 +1,3 @@
-<!-- [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/HfmEOFn-) -->
-
-
-# COMP 536 Final Project: From Simulation to Surrogate
-
-**Author:** Surbhi Dhiman
-**Date:** May 13, 2026  
-
----
 
 ## 1. Scientific Overview
 
@@ -18,8 +9,8 @@ This project involves running several N-body simulations to collect data on the 
 
 ```bash
 # Clone the repository
-git clone final-project-from-simulation-to-surrogate-surbhidhiman
-cd final-project-from-simulation-to-surrogate-surbhidhiman
+git clone N-Body-Cluster-Inference
+cd N-Body-Cluster-Inference
 
 # Install dependencies
 pip install -r requirements.txt
