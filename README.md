@@ -9,7 +9,7 @@ This project involves running several N-body simulations to collect data on the 
 
 ```bash
 # Clone the repository
-git clone [N-Body-Cluster-Inference](https://github.com/surbhidhiman/N-Body-Cluster-Inference.git)
+git clone https://github.com/surbhidhiman/N-Body-Cluster-Inference.git
 cd N-Body-Cluster-Inference
 
 # Install dependencies
